@@ -1,0 +1,21 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables (contains secrets!)
+.env
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+
+# Uploaded user documents (keep folder, ignore user files)
+storage/documents/*
+!storage/documents/.gitkeep
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/

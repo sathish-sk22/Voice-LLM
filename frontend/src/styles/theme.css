@@ -1,0 +1,75 @@
+:root {
+  --molten-lava: #780000;
+  --brick-red: #c1121f;
+  --papaya-whip: #fdf0d5;
+  --deep-space-blue: #003049;
+  --steel-blue: #669bbc;
+
+  --bg-main: #fdf0d5;
+  --bg-surface: #ffffff;
+  --bg-subtle: #faf4e6;
+  --text-primary: #003049;
+  --text-secondary: #3b5b6d;
+  --btn-primary: #003049;
+  --btn-primary-hover: #004569;
+  --btn-secondary: #669bbc;
+  --accent: #c1121f;
+  --critical: #780000;
+  --border-subtle: rgba(0, 48, 73, 0.14);
+}
+
+.dark {
+  --deep-twilight: #03045e;
+  --bright-teal-blue: #0077b6;
+  --turquoise-surf: #00b4d8;
+  --frosted-blue: #90e0ef;
+  --light-cyan: #caf0f8;
+
+  --bg-main: #03045e;
+  --bg-surface: #002868;
+  --bg-subtle: #003b75;
+  --text-primary: #caf0f8;
+  --text-secondary: #90e0ef;
+  --btn-primary: #0077b6;
+  --btn-primary-hover: #0096c7;
+  --btn-secondary: #00b4d8;
+  --accent: #00b4d8;
+  --critical: #c1121f;
+  --border-subtle: rgba(144, 224, 239, 0.22);
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dark .bg-white {
+  background-color: var(--bg-surface) !important;
+  color: var(--text-primary);
+}
+
+.dark .bg-slate-50,
+.dark .bg-slate-100 {
+  background-color: var(--bg-subtle) !important;
+}
+
+.dark .text-slate-900,
+.dark .text-slate-800,
+.dark .text-slate-700 {
+  color: var(--text-primary) !important;
+}
+
+.dark .text-slate-600,
+.dark .text-slate-500,
+.dark .text-slate-400 {
+  color: var(--text-secondary) !important;
+}
+
+.dark .border-slate-200,
+.dark .border-slate-300,
+.dark .border-slate-100 {
+  border-color: var(--border-subtle) !important;
+}

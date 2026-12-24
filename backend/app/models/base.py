@@ -1,0 +1,18 @@
+from datetime import datetime, timezone
+from app.extensions import db
+
+
+def utcnow() -> datetime:
+    """Return current timezone-aware UTC datetime."""
+    return datetime.now(timezone.utc)
+
+
+class TimestampMixin:
+    """Shared created_at and updated_at columns for database models."""
+
+    created_at = db.Column(
+        db.DateTime(timezone=True), default=utcnow, nullable=False
+    )
+    updated_at = db.Column(
+        db.DateTime(timezone=True), default=utcnow, onupdate=utcnow, nullable=False
+    )

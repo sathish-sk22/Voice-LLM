@@ -1,0 +1,80 @@
+{
+  "info": {
+    "name": "VoiceReach AI API v1",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://127.0.0.1:5050/api/v1" },
+    { "key": "token", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "request": { "method": "GET", "url": "{{baseUrl}}/health" }
+    },
+    {
+      "name": "Auth - Register",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/auth/register",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"full_name\": \"Demo User\",\n  \"business_name\": \"VoiceReach Demo\",\n  \"email\": \"demo@voicereach.local\",\n  \"password\": \"DemoPassword123!\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Auth - Login",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/auth/login",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"demo@voicereach.local\",\n  \"password\": \"DemoPassword123!\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Business - Onboarding",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/business/onboarding",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }]
+      }
+    },
+    {
+      "name": "Leads - List",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/leads",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }]
+      }
+    },
+    {
+      "name": "Campaigns - List",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/campaigns",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }]
+      }
+    },
+    {
+      "name": "Interactions - List",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/interactions",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }]
+      }
+    },
+    {
+      "name": "Analytics - Leads",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/analytics/leads",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }]
+      }
+    }
+  ]
+}
